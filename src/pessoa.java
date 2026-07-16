@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
-
 public class pessoa {
+    void saudação () {
+        System.out.println("Olá mundo");
+    }
 }
